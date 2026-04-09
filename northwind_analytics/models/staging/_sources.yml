@@ -1,0 +1,24 @@
+version: 2
+
+sources:
+  - name: northwind
+    description: "Banco de dados Northwind — sistema de vendas"
+    database: northwind
+    schema: public
+    tables:
+      - name: categories
+        description: "Categorias de produtos (Beverages, Condiments, etc.)"
+      - name: customers
+        description: "Clientes da empresa"
+      - name: employees
+        description: "Funcionários / vendedores"
+      - name: orders
+        description: "Pedidos de venda (cabeçalho)"
+      - name: order_details
+        description: "Itens de cada pedido (linhas do pedido)"
+      - name: products
+        description: "Catálogo de produtos"
+      - name: shippers
+        description: "Transportadoras"
+      - name: suppliers
+        description: "Fornecedores de produtos"
